@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary: #F27D26;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-white antialiased;
+    background: radial-gradient(at 0% 0%, #F27D26 0px, transparent 50%), 
+                radial-gradient(at 100% 0%, #0a0a0a 0px, transparent 50%), 
+                radial-gradient(at 100% 100%, #f27c264a 0px, transparent 50%), 
+                radial-gradient(at 0% 100%, #000000 0px, transparent 50%);
+    background-color: #0a0a0a;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
